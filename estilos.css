@@ -1,0 +1,386 @@
+/* ===========================
+   RESET GENERAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* ===========================
+   FONDO PRINCIPAL
+=========================== */
+
+body{
+
+    color:#2b2b2b;
+
+    background:
+        radial-gradient(circle at top left, rgba(255,214,120,.35), transparent 35%),
+        radial-gradient(circle at bottom right, rgba(87,150,88,.30), transparent 40%),
+        linear-gradient(135deg,#edf7e8 0%, #d8ead1 35%, #f4ead2 70%, #fdf7ef 100%);
+
+    background-attachment:fixed;
+
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+
+    background:
+        linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+        url("https://images.unsplash.com/photo-1562522845-dc05ff0fdc1b?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+
+    background-size:cover;
+    background-position:center;
+
+    color:white;
+
+    text-align:center;
+
+    padding:90px 20px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.3);
+
+}
+
+header h1{
+
+    font-size:65px;
+
+    letter-spacing:2px;
+
+    text-shadow:3px 3px 10px rgba(0,0,0,.5);
+
+}
+
+header p{
+
+    margin-top:15px;
+
+    font-size:22px;
+
+}
+
+/* ===========================
+   BARRA DE NAVEGACIÓN
+=========================== */
+
+nav{
+
+    background:rgba(34,34,34,.92);
+
+    backdrop-filter:blur(10px);
+
+    position:sticky;
+
+    top:0;
+
+    z-index:100;
+
+    box-shadow:0 4px 15px rgba(0,0,0,.25);
+
+}
+
+nav ul{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    list-style:none;
+
+    padding:12px;
+
+}
+
+nav li{
+
+    margin:10px;
+
+}
+
+nav a{
+
+    text-decoration:none;
+
+    color:white;
+
+    padding:12px 25px;
+
+    border-radius:40px;
+
+    font-weight:bold;
+
+    letter-spacing:.5px;
+
+    transition:.35s;
+
+}
+
+nav a:hover{
+
+    background:linear-gradient(135deg,#4CAF50,#78c850);
+
+    transform:translateY(-3px);
+
+    box-shadow:0 8px 18px rgba(76,175,80,.45);
+
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+
+    width:90%;
+
+    max-width:1100px;
+
+    margin:45px auto;
+
+    padding:40px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.82);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:25px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.15);
+
+}
+
+.hero h2{
+
+    color:#d97706;
+
+    font-size:38px;
+
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+}
+
+/* ===========================
+   CONTENEDOR
+=========================== */
+
+.contenedor{
+
+    width:90%;
+
+    max-width:1250px;
+
+    margin:40px auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:35px;
+
+}
+
+/* ===========================
+   TARJETAS
+=========================== */
+
+.card{
+
+    background:rgba(255,255,255,.88);
+
+    backdrop-filter:blur(12px);
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(255,255,255,.5);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-12px) scale(1.02);
+
+    box-shadow:0 25px 45px rgba(0,0,0,.18);
+
+}
+
+.card img{
+
+    width:100%;
+
+    height:260px;
+
+    object-fit:cover;
+
+    transition:.4s;
+
+}
+
+.card:hover img{
+
+    transform:scale(1.06);
+
+}
+
+.info{
+
+    padding:25px;
+
+}
+
+.info h2{
+
+    color:#c96a00;
+
+    margin-bottom:15px;
+
+    font-size:28px;
+
+}
+
+.info p{
+
+    line-height:1.8;
+
+    text-align:justify;
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+    margin-top:60px;
+
+    background:#222;
+
+    color:white;
+
+    text-align:center;
+
+    padding:30px;
+
+    font-size:17px;
+
+}
+
+/* ===========================
+   SCROLL BAR
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#ececec;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#5e9d4d;
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#3f7d36;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+header{
+
+padding:70px 20px;
+
+}
+
+header h1{
+
+font-size:45px;
+
+}
+
+header p{
+
+font-size:18px;
+
+}
+
+.hero{
+
+padding:25px;
+
+}
+
+.hero h2{
+
+font-size:30px;
+
+}
+
+.hero p{
+
+font-size:16px;
+
+}
+
+nav ul{
+
+flex-direction:column;
+
+}
+
+nav li{
+
+margin:8px 0;
+
+}
+
+.card img{
+
+height:220px;
+
+}
+
+}
